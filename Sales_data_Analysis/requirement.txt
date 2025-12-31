@@ -1,0 +1,52 @@
+⚙️ Requirements
+
+🖥️ System Requirements
+
+Operating System: Windows / macOS / Linux
+Python Version: Python 3.8 or above
+Code Editor: VS Code / PyCharm / Jupyter Notebook
+Command Line: Command Prompt / Terminal
+
+🐍 Python Libraries
+The following Python libraries are required to run the sales data analysis:
+
+pandas
+numpy
+matplotlib
+seaborn
+
+📦 Installation Steps
+Install all required libraries using pip:
+
+pip install pandas numpy matplotlib seaborn
+
+Verify installation:
+
+python --version
+pip list
+
+📁 Project Files Required
+Ensure the following files are present in the project directory:
+
+Sales_data_Analysis/
+│
+├── sales_data.csv
+├── sales_analysis.py
+├── report.md
+└── README.md
+
+📊 Dataset Requirement
+File format: CSV
+Dataset name: sales_data.csv
+Data should be clean and structured
+No missing or null values
+🚀 Optional Tools (Recommended)
+Git & GitHub – for version control and project hosting
+Power BI / Tableau – for data visualization
+Excel – for initial data review
+
+✅ Compatibility
+This project is compatible with:
+Local Python execution
+Jupyter Notebook environment
+GitHub-hosted repositories
